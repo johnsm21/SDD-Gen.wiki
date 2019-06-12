@@ -55,7 +55,7 @@ Takes in a set of ontology IRIs and loads them into the SDD mapper.
 
 ### POST Populate SDD: http://127.0.0.1:5000/populate-sdd/
 #### Description:
-Takes in a set of ontology IRIs, N the number of responses for each ontological term, a data dictionary and generates an SDD with the top N matches ontological term for each attribute.
+Takes in a set of ontology IRIs, N the number of responses for each ontological term, a data dictionary and generates an SDD with the top N matches for each ontological term
 #### Headers: Content-Type application/json
 #### Body raw (application/json)
 ```json
